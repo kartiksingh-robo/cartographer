@@ -1,0 +1,39 @@
+running develop
+Removing /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team-solution.egg-link (link to .)
+running egg_info
+writing ../../build/team_solution/team_solution.egg-info/PKG-INFO
+writing dependency_links to ../../build/team_solution/team_solution.egg-info/dependency_links.txt
+writing entry points to ../../build/team_solution/team_solution.egg-info/entry_points.txt
+writing requirements to ../../build/team_solution/team_solution.egg-info/requires.txt
+writing top-level names to ../../build/team_solution/team_solution.egg-info/top_level.txt
+reading manifest file '../../build/team_solution/team_solution.egg-info/SOURCES.txt'
+writing manifest file '../../build/team_solution/team_solution.egg-info/SOURCES.txt'
+running build
+running build_py
+copying team_solution/map_merger_node.py -> /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution
+copying team_solution/robot_controller.py -> /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution
+running install
+running install_lib
+creating /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+copying /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution/coordination_node.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+copying /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution/__init__.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+copying /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution/solution_node.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+copying /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution/map_merger_node.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+copying /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution/robot_controller.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+byte-compiling /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/coordination_node.py to coordination_node.cpython-312.pyc
+byte-compiling /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/solution_node.py to solution_node.cpython-312.pyc
+byte-compiling /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/map_merger_node.py to map_merger_node.cpython-312.pyc
+byte-compiling /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/robot_controller.py to robot_controller.cpython-312.pyc
+running install_data
+copying resource/team_solution -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/ament_index/resource_index/packages
+copying package.xml -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution
+copying launch/solution.launch.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/launch
+copying rviz/solution.rviz -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/rviz
+running install_egg_info
+Copying ../../build/team_solution/team_solution.egg-info to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution-0.1.0-py3.12.egg-info
+running install_scripts
+Installing coordination_node script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+Installing map_merger_node script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+Installing robot_controller script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+writing list of installed files to '/home/kartik/cartographer_ws/cartographer/build/team_solution/install.log'

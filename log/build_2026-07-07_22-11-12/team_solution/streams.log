@@ -1,0 +1,86 @@
+[0.007s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/team_solution': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kartik/cartographer_ws/cartographer/src/team_solution -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kartik/cartographer_ws/cartographer/install/team_solution
+[0.071s] -- The C compiler identification is GNU 13.3.0
+[0.189s] -- The CXX compiler identification is GNU 13.3.0
+[0.205s] -- Detecting C compiler ABI info
+[0.315s] -- Detecting C compiler ABI info - done
+[0.321s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.321s] -- Detecting C compile features
+[0.322s] -- Detecting C compile features - done
+[0.330s] -- Detecting CXX compiler ABI info
+[0.443s] -- Detecting CXX compiler ABI info - done
+[0.452s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.452s] -- Detecting CXX compile features
+[0.453s] -- Detecting CXX compile features - done
+[0.456s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.582s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.637s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.678s] -- Found rclpy: 7.1.11 (/opt/ros/jazzy/share/rclpy/cmake)
+[0.681s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.725s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.737s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.751s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.767s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.838s] -- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.861s] -- Found tf2_ros: 0.36.21 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[0.939s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.942s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.030s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.051s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.074s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.226s] -- Found tf2_geometry_msgs: 0.36.21 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[1.240s] -- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[1.241s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.241s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.410s] -- Configuring done (1.4s)
+[1.414s] -- Generating done (0.0s)
+[1.416s] -- Build files have been written to: /home/kartik/cartographer_ws/cartographer/build/team_solution
+[1.426s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/team_solution' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kartik/cartographer_ws/cartographer/src/team_solution -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kartik/cartographer_ws/cartographer/install/team_solution
+[1.427s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/team_solution': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kartik/cartographer_ws/cartographer/build/team_solution -- -j16 -l16
+[1.506s] Built target ament_cmake_python_symlink_team_solution
+[1.681s] running egg_info
+[1.681s] creating team_solution.egg-info
+[1.693s] writing team_solution.egg-info/PKG-INFO
+[1.693s] writing dependency_links to team_solution.egg-info/dependency_links.txt
+[1.693s] writing top-level names to team_solution.egg-info/top_level.txt
+[1.693s] writing manifest file 'team_solution.egg-info/SOURCES.txt'
+[1.729s] reading manifest file 'team_solution.egg-info/SOURCES.txt'
+[1.730s] writing manifest file 'team_solution.egg-info/SOURCES.txt'
+[1.752s] Built target ament_cmake_python_build_team_solution_egg
+[1.763s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/team_solution' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kartik/cartographer_ws/cartographer/build/team_solution -- -j16 -l16
+[1.776s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/team_solution': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kartik/cartographer_ws/cartographer/build/team_solution
+[1.785s] -- Install configuration: ""
+[1.786s] -- Execute custom install script
+[1.786s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/pythonpath.sh
+[1.794s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/pythonpath.dsv
+[1.801s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution-0.0.0-py3.12.egg-info/PKG-INFO
+[1.810s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution-0.0.0-py3.12.egg-info/SOURCES.txt
+[1.818s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution-0.0.0-py3.12.egg-info/dependency_links.txt
+[1.826s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution-0.0.0-py3.12.egg-info/top_level.txt
+[1.834s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/__init__.py
+[1.844s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/map_merger.py
+[1.854s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/robot_agent.py
+[1.865s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/solution_node.py
+[1.878s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution/robot_agent.py
+[1.896s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution/map_merger.py
+[1.909s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/launch/solution.launch.py
+[1.934s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/ament_index/resource_index/package_run_dependencies/team_solution
+[1.949s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/ament_index/resource_index/parent_prefix_path/team_solution
+[1.970s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/ament_prefix_path.sh
+[1.989s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/ament_prefix_path.dsv
+[2.003s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/path.sh
+[2.015s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/path.dsv
+[2.030s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/local_setup.bash
+[2.048s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/local_setup.sh
+[2.067s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/local_setup.zsh
+[2.081s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/local_setup.dsv
+[2.103s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/package.dsv
+[2.118s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/ament_index/resource_index/packages/team_solution
+[2.133s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/cmake/team_solutionConfig.cmake
+[2.150s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/cmake/team_solutionConfig-version.cmake
+[2.164s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/package.xml
+[2.230s] Listing '/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution'...
+[2.230s] Compiling '/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/__init__.py'...
+[2.230s] Compiling '/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/map_merger.py'...
+[2.230s] Compiling '/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/robot_agent.py'...
+[2.230s] Compiling '/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/solution_node.py'...
+[2.236s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/team_solution' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kartik/cartographer_ws/cartographer/build/team_solution

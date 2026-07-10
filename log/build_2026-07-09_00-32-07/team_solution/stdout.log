@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing team_solution.egg-info/PKG-INFO
+writing dependency_links to team_solution.egg-info/dependency_links.txt
+writing entry points to team_solution.egg-info/entry_points.txt
+writing requirements to team_solution.egg-info/requires.txt
+writing top-level names to team_solution.egg-info/top_level.txt
+reading manifest file 'team_solution.egg-info/SOURCES.txt'
+writing manifest file 'team_solution.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team-solution.egg-link (link to .)
+Installing coordination_node script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+Installing map_merger_node script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+Installing robot_controller script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+
+Installed /home/kartik/cartographer_ws/cartographer/build/team_solution
+running symlink_data

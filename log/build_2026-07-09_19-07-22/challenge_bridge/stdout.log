@@ -1,0 +1,27 @@
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/kartik/cartographer_ws/cartographer/build/challenge_bridge
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/launch/competition.launch.py
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/models/robot.sdf
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/worlds/training_world_1.sdf
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/worlds/training_world_2.sdf
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/worlds/training_world_3.sdf
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/ament_index/resource_index/package_run_dependencies/challenge_bridge
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/ament_index/resource_index/parent_prefix_path/challenge_bridge
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/environment/path.sh
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/environment/path.dsv
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/local_setup.bash
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/local_setup.sh
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/local_setup.zsh
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/local_setup.dsv
+-- Symlinking: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.dsv
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/ament_index/resource_index/packages/challenge_bridge
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/cmake/challenge_bridgeConfig.cmake
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/cmake/challenge_bridgeConfig-version.cmake
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.xml

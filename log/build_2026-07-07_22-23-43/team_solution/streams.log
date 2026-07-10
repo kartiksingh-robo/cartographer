@@ -1,0 +1,51 @@
+[0.010s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/team_solution': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kartik/cartographer_ws/cartographer/src/team_solution -DCMAKE_INSTALL_PREFIX=/home/kartik/cartographer_ws/cartographer/install/team_solution
+[0.142s] -- The C compiler identification is GNU 13.3.0
+[0.274s] -- The CXX compiler identification is GNU 13.3.0
+[0.321s] -- Detecting C compiler ABI info
+[0.498s] -- Detecting C compiler ABI info - done
+[0.505s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.505s] -- Detecting C compile features
+[0.505s] -- Detecting C compile features - done
+[0.513s] -- Detecting CXX compiler ABI info
+[0.707s] -- Detecting CXX compiler ABI info - done
+[0.714s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.714s] -- Detecting CXX compile features
+[0.714s] -- Detecting CXX compile features - done
+[0.718s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.896s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.018s] -- Found rclpy: 7.1.11 (/opt/ros/jazzy/share/rclpy/cmake)
+[1.020s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.058s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.070s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.084s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.099s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.170s] -- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[1.192s] -- Found tf2_ros: 0.36.21 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[1.271s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.274s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.407s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.435s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.466s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.712s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.814s] -- Configuring done (1.8s)
+[1.818s] -- Generating done (0.0s)
+[1.848s] -- Build files have been written to: /home/kartik/cartographer_ws/cartographer/build/team_solution
+[1.861s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/team_solution' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kartik/cartographer_ws/cartographer/src/team_solution -DCMAKE_INSTALL_PREFIX=/home/kartik/cartographer_ws/cartographer/install/team_solution
+[1.863s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/team_solution': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kartik/cartographer_ws/cartographer/build/team_solution -- -j16 -l16
+[1.981s] Built target ament_cmake_python_copy_team_solution
+[2.160s] running egg_info
+[2.172s] writing team_solution.egg-info/PKG-INFO
+[2.173s] writing dependency_links to team_solution.egg-info/dependency_links.txt
+[2.173s] writing top-level names to team_solution.egg-info/top_level.txt
+[2.209s] reading manifest file 'team_solution.egg-info/SOURCES.txt'
+[2.209s] writing manifest file 'team_solution.egg-info/SOURCES.txt'
+[2.235s] Built target ament_cmake_python_build_team_solution_egg
+[2.248s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/team_solution' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kartik/cartographer_ws/cartographer/build/team_solution -- -j16 -l16
+[2.266s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/team_solution': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kartik/cartographer_ws/cartographer/build/team_solution
+[2.276s] -- Install configuration: ""
+[2.277s] -- Up-to-date: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution-0.1.0-py3.12.egg-info
+[2.277s] -- Up-to-date: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+[2.315s] Listing '/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution'...
+[2.319s] -- Up-to-date: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/launch
+[2.319s] -- Installing: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/package.dsv
+[2.321s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/team_solution' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kartik/cartographer_ws/cartographer/build/team_solution

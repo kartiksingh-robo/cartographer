@@ -1,0 +1,229 @@
+[0.066s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.066s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x76a40fe76f00>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x76a40ffabe00>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x76a40ffabe00>>)
+[0.091s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.091s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.091s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.091s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.091s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.091s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.091s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/kartik/cartographer_ws/cartographer'
+[0.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extensions ['ignore', 'ignore_ament_install']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extension 'ignore'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extension 'ignore_ament_install'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extensions ['colcon_pkg']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extension 'colcon_pkg'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extensions ['colcon_meta']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extension 'colcon_meta'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extensions ['ros']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extension 'ros'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extensions ['cmake', 'python']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extension 'cmake'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extension 'python'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extensions ['python_setup_py']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(eval) by extension 'python_setup_py'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/challenge_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/challenge_bridge) by extension 'ignore'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/challenge_bridge) by extension 'ignore_ament_install'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/challenge_bridge) by extensions ['colcon_pkg']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/challenge_bridge) by extension 'colcon_pkg'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/challenge_bridge) by extensions ['colcon_meta']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/challenge_bridge) by extension 'colcon_meta'
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/challenge_bridge) by extensions ['ros']
+[0.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/challenge_bridge) by extension 'ros'
+[0.112s] DEBUG:colcon.colcon_core.package_identification:Package 'src/challenge_bridge' with type 'ros.ament_cmake' and name 'challenge_bridge'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extension 'ignore'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extension 'ignore_ament_install'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extensions ['colcon_pkg']
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extension 'colcon_pkg'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extensions ['colcon_meta']
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extension 'colcon_meta'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extensions ['ros']
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extension 'ros'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extensions ['cmake', 'python']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extension 'cmake'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extension 'python'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extensions ['python_setup_py']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/docs) by extension 'python_setup_py'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/team_solution) by extensions ['ignore', 'ignore_ament_install']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/team_solution) by extension 'ignore'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/team_solution) by extension 'ignore_ament_install'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/team_solution) by extensions ['colcon_pkg']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/team_solution) by extension 'colcon_pkg'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/team_solution) by extensions ['colcon_meta']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/team_solution) by extension 'colcon_meta'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/team_solution) by extensions ['ros']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/team_solution) by extension 'ros'
+[0.113s] DEBUG:colcon.colcon_core.package_identification:Package 'src/team_solution' with type 'ros.ament_python' and name 'team_solution'
+[0.113s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.114s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.114s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.114s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.114s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.126s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.126s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.128s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 404 installed packages in /opt/ros/jazzy
+[0.129s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'challenge_bridge' build argument 'cmake_args' from command line to 'None'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'challenge_bridge' build argument 'cmake_target' from command line to 'None'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'challenge_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'challenge_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'challenge_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'challenge_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'challenge_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'challenge_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'challenge_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.159s] DEBUG:colcon.colcon_core.verb:Building package 'challenge_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kartik/cartographer_ws/cartographer/build/challenge_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge', 'merge_install': False, 'path': '/home/kartik/cartographer_ws/cartographer/src/challenge_bridge', 'symlink_install': True, 'test_result_base': None}
+[0.160s] Level 5:colcon.colcon_core.verb:set package 'team_solution' build argument 'cmake_args' from command line to 'None'
+[0.160s] Level 5:colcon.colcon_core.verb:set package 'team_solution' build argument 'cmake_target' from command line to 'None'
+[0.160s] Level 5:colcon.colcon_core.verb:set package 'team_solution' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.160s] Level 5:colcon.colcon_core.verb:set package 'team_solution' build argument 'cmake_clean_cache' from command line to 'False'
+[0.160s] Level 5:colcon.colcon_core.verb:set package 'team_solution' build argument 'cmake_clean_first' from command line to 'False'
+[0.160s] Level 5:colcon.colcon_core.verb:set package 'team_solution' build argument 'cmake_force_configure' from command line to 'False'
+[0.160s] Level 5:colcon.colcon_core.verb:set package 'team_solution' build argument 'ament_cmake_args' from command line to 'None'
+[0.160s] Level 5:colcon.colcon_core.verb:set package 'team_solution' build argument 'catkin_cmake_args' from command line to 'None'
+[0.160s] Level 5:colcon.colcon_core.verb:set package 'team_solution' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.160s] DEBUG:colcon.colcon_core.verb:Building package 'team_solution' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kartik/cartographer_ws/cartographer/build/team_solution', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kartik/cartographer_ws/cartographer/install/team_solution', 'merge_install': False, 'path': '/home/kartik/cartographer_ws/cartographer/src/team_solution', 'symlink_install': True, 'test_result_base': None}
+[0.160s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.161s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.161s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kartik/cartographer_ws/cartographer/src/challenge_bridge' with build type 'ament_cmake'
+[0.161s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kartik/cartographer_ws/cartographer/src/challenge_bridge'
+[0.162s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.162s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.162s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.165s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kartik/cartographer_ws/cartographer/src/team_solution' with build type 'ament_python'
+[0.165s] Level 1:colcon.colcon_core.shell:create_environment_hook('team_solution', 'ament_prefix_path')
+[0.165s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/hook/ament_prefix_path.ps1'
+[0.166s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/hook/ament_prefix_path.dsv'
+[0.166s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/hook/ament_prefix_path.sh'
+[0.166s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.166s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.171s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kartik/cartographer_ws/cartographer/build/challenge_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kartik/cartographer_ws/cartographer/build/challenge_bridge -- -j16 -l16
+[0.310s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kartik/cartographer_ws/cartographer/src/team_solution'
+[0.310s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.310s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.313s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kartik/cartographer_ws/cartographer/build/challenge_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kartik/cartographer_ws/cartographer/build/challenge_bridge -- -j16 -l16
+[0.324s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kartik/cartographer_ws/cartographer/build/challenge_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kartik/cartographer_ws/cartographer/build/challenge_bridge
+[0.343s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(challenge_bridge)
+[0.344s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kartik/cartographer_ws/cartographer/build/challenge_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kartik/cartographer_ws/cartographer/build/challenge_bridge
+[0.345s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge' for CMake module files
+[0.345s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge' for CMake config files
+[0.345s] Level 1:colcon.colcon_core.shell:create_environment_hook('challenge_bridge', 'cmake_prefix_path')
+[0.345s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/hook/cmake_prefix_path.ps1'
+[0.346s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/hook/cmake_prefix_path.dsv'
+[0.346s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/hook/cmake_prefix_path.sh'
+[0.346s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/bin'
+[0.346s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/lib/pkgconfig/challenge_bridge.pc'
+[0.347s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/lib/python3.12/site-packages'
+[0.347s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/bin'
+[0.347s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.ps1'
+[0.347s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.dsv'
+[0.348s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.sh'
+[0.348s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.bash'
+[0.348s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.zsh'
+[0.349s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/colcon-core/packages/challenge_bridge)
+[0.349s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(challenge_bridge)
+[0.349s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge' for CMake module files
+[0.350s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge' for CMake config files
+[0.350s] Level 1:colcon.colcon_core.shell:create_environment_hook('challenge_bridge', 'cmake_prefix_path')
+[0.350s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/hook/cmake_prefix_path.ps1'
+[0.350s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/hook/cmake_prefix_path.dsv'
+[0.350s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/hook/cmake_prefix_path.sh'
+[0.351s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/bin'
+[0.351s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/lib/pkgconfig/challenge_bridge.pc'
+[0.351s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/lib/python3.12/site-packages'
+[0.351s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/bin'
+[0.351s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.ps1'
+[0.351s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.dsv'
+[0.352s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.sh'
+[0.352s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.bash'
+[0.352s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.zsh'
+[0.352s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/colcon-core/packages/challenge_bridge)
+[0.682s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: bdist, bdist_dumb, test, bdist_egg, easy_install, clean, build_scripts, compile_catalog, editable_wheel, develop, build, symlink_data, upload, rotate, install, install_egg_info, extract_messages, egg_info, install_scripts, build_py, sdist, alias, register, setopt, build_ext, dist_info, bdist_rpm, saveopts, build_clib, check, update_catalog, init_catalog, install_data, install_headers, install_lib, upload_docs, bdist_wheel
+[0.895s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --record, --index-url, --install-layout, --verbose, --install-dir, --dry-run, --uninstall, --no-find-links, --upgrade, --editable, --exclude-scripts, --optimize, --no-user-cfg, --user, --zip-ok, --local-snapshots-ok, --script-dir, --egg-path, --version, --find-links, --no-deps, --help, --always-unzip, --build-directory, --quiet, --prefix, --always-copy, --allow-hosts, --multi-version, --force-installation-into-system-dir, --site-dirs
+[0.895s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/ament_index/resource_index/packages/team_solution
+[0.895s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/package.xml
+[0.895s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/launch/solution.launch.py
+[0.895s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/rviz/solution.rviz
+[0.895s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution/coordination_node
+[0.895s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution/map_merger_node
+[0.895s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution/robot_controller
+[0.896s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kartik/cartographer_ws/cartographer/build/team_solution': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kartik/cartographer_ws/cartographer/build/team_solution/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kartik/cartographer_ws/cartographer/build/team_solution/build --no-deps symlink_data --force
+[1.289s] Level 1:colcon.colcon_core.shell:create_environment_hook('team_solution', 'pythonpath_develop')
+[1.289s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kartik/cartographer_ws/cartographer/build/team_solution/share/team_solution/hook/pythonpath_develop.ps1'
+[1.290s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kartik/cartographer_ws/cartographer/build/team_solution' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kartik/cartographer_ws/cartographer/build/team_solution/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kartik/cartographer_ws/cartographer/build/team_solution/build --no-deps symlink_data --force
+[1.290s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kartik/cartographer_ws/cartographer/build/team_solution/share/team_solution/hook/pythonpath_develop.dsv'
+[1.290s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kartik/cartographer_ws/cartographer/build/team_solution/share/team_solution/hook/pythonpath_develop.sh'
+[1.290s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/team_solution' for CMake module files
+[1.291s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/team_solution' for CMake config files
+[1.291s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/team_solution/lib'
+[1.291s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/team_solution/bin'
+[1.291s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/pkgconfig/team_solution.pc'
+[1.291s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages'
+[1.291s] Level 1:colcon.colcon_core.shell:create_environment_hook('team_solution', 'pythonpath')
+[1.292s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/hook/pythonpath.ps1'
+[1.292s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/hook/pythonpath.dsv'
+[1.292s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/hook/pythonpath.sh'
+[1.292s] Level 1:colcon.colcon_core.environment:checking '/home/kartik/cartographer_ws/cartographer/install/team_solution/bin'
+[1.292s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(team_solution)
+[1.293s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/package.ps1'
+[1.293s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/package.dsv'
+[1.293s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/package.sh'
+[1.293s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/package.bash'
+[1.294s] INFO:colcon.colcon_core.shell:Creating package script '/home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/package.zsh'
+[1.294s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kartik/cartographer_ws/cartographer/install/team_solution/share/colcon-core/packages/team_solution)
+[1.294s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.294s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.294s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.294s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.298s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.298s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.298s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.309s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.309s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kartik/cartographer_ws/cartographer/install/local_setup.ps1'
+[1.310s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kartik/cartographer_ws/cartographer/install/_local_setup_util_ps1.py'
+[1.311s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kartik/cartographer_ws/cartographer/install/setup.ps1'
+[1.311s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kartik/cartographer_ws/cartographer/install/local_setup.sh'
+[1.312s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kartik/cartographer_ws/cartographer/install/_local_setup_util_sh.py'
+[1.312s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kartik/cartographer_ws/cartographer/install/setup.sh'
+[1.313s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kartik/cartographer_ws/cartographer/install/local_setup.bash'
+[1.313s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kartik/cartographer_ws/cartographer/install/setup.bash'
+[1.313s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kartik/cartographer_ws/cartographer/install/local_setup.zsh'
+[1.314s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kartik/cartographer_ws/cartographer/install/setup.zsh'

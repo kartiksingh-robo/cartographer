@@ -1,0 +1,23 @@
+[1.325s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/team_solution': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kartik/cartographer_ws/cartographer/build/team_solution/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kartik/cartographer_ws/cartographer/build/team_solution/build --no-deps symlink_data --force
+[1.722s] running develop
+[1.937s] running egg_info
+[1.957s] writing team_solution.egg-info/PKG-INFO
+[1.957s] writing dependency_links to team_solution.egg-info/dependency_links.txt
+[1.957s] writing entry points to team_solution.egg-info/entry_points.txt
+[1.957s] writing requirements to team_solution.egg-info/requires.txt
+[1.957s] writing top-level names to team_solution.egg-info/top_level.txt
+[1.998s] reading manifest file 'team_solution.egg-info/SOURCES.txt'
+[1.998s] writing manifest file 'team_solution.egg-info/SOURCES.txt'
+[2.020s] running build_ext
+[2.020s] Creating /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team-solution.egg-link (link to .)
+[2.021s] Installing coordination_node script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+[2.021s] Installing map_merger_node script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+[2.021s] Installing robot_controller script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+[2.021s] 
+[2.022s] Installed /home/kartik/cartographer_ws/cartographer/build/team_solution
+[2.022s] running symlink_data
+[2.022s] symbolically linking /home/kartik/cartographer_ws/cartographer/build/team_solution/resource/team_solution -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/ament_index/resource_index/packages
+[2.022s] symbolically linking /home/kartik/cartographer_ws/cartographer/build/team_solution/package.xml -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution
+[2.022s] symbolically linking /home/kartik/cartographer_ws/cartographer/build/team_solution/launch/solution.launch.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/launch
+[2.022s] symbolically linking /home/kartik/cartographer_ws/cartographer/build/team_solution/rviz/solution.rviz -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/rviz
+[2.056s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/team_solution' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kartik/cartographer_ws/cartographer/build/team_solution/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kartik/cartographer_ws/cartographer/build/team_solution/build --no-deps symlink_data --force

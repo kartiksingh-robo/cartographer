@@ -1,0 +1,39 @@
+Built target ament_cmake_python_symlink_team_solution
+running egg_info
+writing team_solution.egg-info/PKG-INFO
+writing dependency_links to team_solution.egg-info/dependency_links.txt
+writing top-level names to team_solution.egg-info/top_level.txt
+reading manifest file 'team_solution.egg-info/SOURCES.txt'
+writing manifest file 'team_solution.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_team_solution_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/pythonpath.sh
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/pythonpath.dsv
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution-0.0.0-py3.12.egg-info/PKG-INFO
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution-0.0.0-py3.12.egg-info/top_level.txt
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/__init__.py
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/map_merger.py
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/robot_agent.py
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/solution_node.py
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution/robot_agent.py
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution/map_merger.py
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/launch/solution.launch.py
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/ament_index/resource_index/package_run_dependencies/team_solution
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/ament_index/resource_index/parent_prefix_path/team_solution
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/path.sh
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/environment/path.dsv
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/local_setup.bash
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/local_setup.sh
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/local_setup.zsh
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/local_setup.dsv
+-- Symlinking: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/package.dsv
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/ament_index/resource_index/packages/team_solution
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/cmake/team_solutionConfig.cmake
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/cmake/team_solutionConfig-version.cmake
+-- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/package.xml
+Listing '/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution'...

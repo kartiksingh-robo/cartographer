@@ -1,0 +1,142 @@
+Panels:
+  - Class: rviz_common/Displays
+    Help Height: 78
+    Name: Displays
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+        - /Status1
+        - /TF1
+        - /Robot1_Scan1
+        - /Robot2_Scan1
+        - /Global_Map1
+        - /Robot1_Map1
+        - /Robot2_Map1
+        - /Robot1_Frontiers1
+        - /Robot2_Frontiers1
+      Splitter Ratio: 0.5
+    Tree Height: 500
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.5
+      Cell Size: 1
+      Class: rviz_default_plugins/Grid
+      Color: 160; 160; 164
+      Enabled: true
+      Line Style:
+        Line Width: 0.03
+        Value: Lines
+      Name: Grid
+      Normal Cell Count: 0
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Plane: XY
+      Plane Cell Count: 10
+      Reference Frame: <Fixed Frame>
+      Value: true
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Frame Timeout: 15
+      Frames:
+        All Enabled: true
+      Marker Scale: 1
+      Name: TF
+      Show Arrows: true
+      Show Axes: true
+      Show Names: true
+      Update Interval: 0
+      Value: true
+    - Class: rviz_default_plugins/Map
+      Enabled: true
+      Name: Global_Map
+      Topic:
+        Value: /global_map
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      Alpha: 0.8
+      Color Scheme: map
+      Value: true
+    - Class: rviz_default_plugins/Map
+      Enabled: false
+      Name: Robot1_Map
+      Topic:
+        Value: /robot_1/local_map
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      Alpha: 0.5
+      Color Scheme: map
+      Value: true
+    - Class: rviz_default_plugins/Map
+      Enabled: false
+      Name: Robot2_Map
+      Topic:
+        Value: /robot_2/local_map
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      Alpha: 0.5
+      Color Scheme: map
+      Value: true
+    - Class: rviz_default_plugins/LaserScan
+      Enabled: true
+      Name: Robot1_Scan
+      Topic:
+        Value: /robot_1/scan
+        Reliability Policy: Best Effort
+      Size (m): 0.1
+      Style: Flat Squares
+      Color: 255; 0; 0
+      Value: true
+    - Class: rviz_default_plugins/LaserScan
+      Enabled: true
+      Name: Robot2_Scan
+      Topic:
+        Value: /robot_2/scan
+        Reliability Policy: Best Effort
+      Size (m): 0.1
+      Style: Flat Squares
+      Color: 0; 0; 255
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Robot1_Frontiers
+      Topic:
+        Value: /robot_1/frontiers_markers
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Robot2_Frontiers
+      Topic:
+        Value: /robot_2/frontiers_markers
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: global_map
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+      Hide Inactive Objects: true
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Current View
+      Target Frame: <Fixed Frame>
+      Value: Orbit (rviz)
+Window Geometry:
+  Displays:
+    collapsed: false
+  Height: 1000
+  Hide Left Dock: false
+  Hide Right Dock: false
+  Width: 1200
+  X: 0
+  Y: 0

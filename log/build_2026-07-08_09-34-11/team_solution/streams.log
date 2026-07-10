@@ -1,0 +1,44 @@
+[1.058s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/team_solution': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kartik/cartographer_ws/cartographer/build/team_solution/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/kartik/cartographer_ws/cartographer/build/team_solution/build
+[1.436s] running develop
+[1.656s] Removing /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team-solution.egg-link (link to .)
+[1.693s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/team_solution' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kartik/cartographer_ws/cartographer/build/team_solution/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/kartik/cartographer_ws/cartographer/build/team_solution/build
+[1.695s] Invoking command in '/home/kartik/cartographer_ws/cartographer/src/team_solution': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kartik/cartographer_ws/cartographer/build/team_solution/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/team_solution build --build-base /home/kartik/cartographer_ws/cartographer/build/team_solution/build install --record /home/kartik/cartographer_ws/cartographer/build/team_solution/install.log --install-scripts $base/lib/team_solution --single-version-externally-managed install_data --force
+[2.002s] running egg_info
+[2.022s] writing ../../build/team_solution/team_solution.egg-info/PKG-INFO
+[2.023s] writing dependency_links to ../../build/team_solution/team_solution.egg-info/dependency_links.txt
+[2.023s] writing entry points to ../../build/team_solution/team_solution.egg-info/entry_points.txt
+[2.023s] writing requirements to ../../build/team_solution/team_solution.egg-info/requires.txt
+[2.023s] writing top-level names to ../../build/team_solution/team_solution.egg-info/top_level.txt
+[2.064s] reading manifest file '../../build/team_solution/team_solution.egg-info/SOURCES.txt'
+[2.065s] writing manifest file '../../build/team_solution/team_solution.egg-info/SOURCES.txt'
+[2.065s] running build
+[2.065s] running build_py
+[2.067s] copying team_solution/coordination_node.py -> /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution
+[2.067s] copying team_solution/map_merger_node.py -> /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution
+[2.068s] copying team_solution/robot_controller.py -> /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution
+[2.068s] running install
+[2.075s] running install_lib
+[2.096s] creating /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+[2.096s] copying /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution/coordination_node.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+[2.096s] copying /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution/__init__.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+[2.096s] copying /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution/solution_node.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+[2.096s] copying /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution/map_merger_node.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+[2.096s] copying /home/kartik/cartographer_ws/cartographer/build/team_solution/build/lib/team_solution/robot_controller.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution
+[2.096s] byte-compiling /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/coordination_node.py to coordination_node.cpython-312.pyc
+[2.099s] byte-compiling /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/__init__.py to __init__.cpython-312.pyc
+[2.099s] byte-compiling /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/solution_node.py to solution_node.cpython-312.pyc
+[2.099s] byte-compiling /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/map_merger_node.py to map_merger_node.cpython-312.pyc
+[2.102s] byte-compiling /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution/robot_controller.py to robot_controller.cpython-312.pyc
+[2.107s] running install_data
+[2.107s] copying resource/team_solution -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/ament_index/resource_index/packages
+[2.107s] copying package.xml -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution
+[2.108s] copying launch/solution.launch.py -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/launch
+[2.108s] copying rviz/solution.rviz -> /home/kartik/cartographer_ws/cartographer/install/team_solution/share/team_solution/rviz
+[2.108s] running install_egg_info
+[2.130s] Copying ../../build/team_solution/team_solution.egg-info to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team_solution-0.1.0-py3.12.egg-info
+[2.171s] running install_scripts
+[2.352s] Installing coordination_node script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+[2.352s] Installing map_merger_node script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+[2.353s] Installing robot_controller script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+[2.353s] writing list of installed files to '/home/kartik/cartographer_ws/cartographer/build/team_solution/install.log'
+[2.387s] Invoked command in '/home/kartik/cartographer_ws/cartographer/src/team_solution' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kartik/cartographer_ws/cartographer/build/team_solution/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/team_solution build --build-base /home/kartik/cartographer_ws/cartographer/build/team_solution/build install --record /home/kartik/cartographer_ws/cartographer/build/team_solution/install.log --install-scripts $base/lib/team_solution --single-version-externally-managed install_data --force

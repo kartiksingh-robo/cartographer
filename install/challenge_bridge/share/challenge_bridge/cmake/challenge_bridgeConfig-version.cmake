@@ -1,0 +1,1 @@
+/home/kartik/cartographer_ws/cartographer/build/challenge_bridge/ament_cmake_core/challenge_bridgeConfig-version.cmake

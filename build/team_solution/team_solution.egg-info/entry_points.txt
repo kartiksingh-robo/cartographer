@@ -1,0 +1,4 @@
+[console_scripts]
+coordination_node = team_solution.coordination_node:main
+map_merger_node = team_solution.map_merger_node:main
+robot_controller = team_solution.robot_controller:main

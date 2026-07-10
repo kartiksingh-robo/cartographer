@@ -1,0 +1,33 @@
+[0.018s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/challenge_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kartik/cartographer_ws/cartographer/src/challenge_bridge -DCMAKE_INSTALL_PREFIX=/home/kartik/cartographer_ws/cartographer/install/challenge_bridge
+[0.054s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.744s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.943s] -- Configuring done (0.9s)
+[0.953s] -- Generating done (0.0s)
+[0.955s] -- Build files have been written to: /home/kartik/cartographer_ws/cartographer/build/challenge_bridge
+[0.961s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/challenge_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kartik/cartographer_ws/cartographer/src/challenge_bridge -DCMAKE_INSTALL_PREFIX=/home/kartik/cartographer_ws/cartographer/install/challenge_bridge
+[0.962s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/challenge_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kartik/cartographer_ws/cartographer/build/challenge_bridge -- -j16 -l16
+[1.026s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/challenge_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kartik/cartographer_ws/cartographer/build/challenge_bridge -- -j16 -l16
+[1.041s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/challenge_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kartik/cartographer_ws/cartographer/build/challenge_bridge
+[1.051s] -- Install configuration: ""
+[1.052s] -- Execute custom install script
+[1.053s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/launch/competition.launch.py
+[1.053s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/models/robot.sdf
+[1.053s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/worlds/training_world_1.sdf
+[1.054s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/worlds/training_world_2.sdf
+[1.054s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/worlds/training_world_3.sdf
+[1.054s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/ament_index/resource_index/package_run_dependencies/challenge_bridge
+[1.054s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/ament_index/resource_index/parent_prefix_path/challenge_bridge
+[1.054s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/environment/ament_prefix_path.sh
+[1.054s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/environment/ament_prefix_path.dsv
+[1.055s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/environment/path.sh
+[1.055s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/environment/path.dsv
+[1.055s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/local_setup.bash
+[1.055s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/local_setup.sh
+[1.055s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/local_setup.zsh
+[1.055s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/local_setup.dsv
+[1.056s] -- Symlinking: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.dsv
+[1.075s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/ament_index/resource_index/packages/challenge_bridge
+[1.075s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/cmake/challenge_bridgeConfig.cmake
+[1.075s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/cmake/challenge_bridgeConfig-version.cmake
+[1.075s] -- Up-to-date symlink: /home/kartik/cartographer_ws/cartographer/install/challenge_bridge/share/challenge_bridge/package.xml
+[1.079s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/challenge_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kartik/cartographer_ws/cartographer/build/challenge_bridge

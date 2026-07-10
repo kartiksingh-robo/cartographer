@@ -1,0 +1,19 @@
+[0.742s] Invoking command in '/home/kartik/cartographer_ws/cartographer/build/team_solution': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kartik/cartographer_ws/cartographer/build/team_solution/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kartik/cartographer_ws/cartographer/build/team_solution/build --no-deps symlink_data
+[0.953s] running develop
+[1.070s] running egg_info
+[1.081s] writing team_solution.egg-info/PKG-INFO
+[1.081s] writing dependency_links to team_solution.egg-info/dependency_links.txt
+[1.081s] writing entry points to team_solution.egg-info/entry_points.txt
+[1.081s] writing requirements to team_solution.egg-info/requires.txt
+[1.081s] writing top-level names to team_solution.egg-info/top_level.txt
+[1.104s] reading manifest file 'team_solution.egg-info/SOURCES.txt'
+[1.105s] writing manifest file 'team_solution.egg-info/SOURCES.txt'
+[1.117s] running build_ext
+[1.117s] Creating /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages/team-solution.egg-link (link to .)
+[1.118s] Installing coordination_node script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+[1.118s] Installing map_merger_node script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+[1.118s] Installing robot_controller script to /home/kartik/cartographer_ws/cartographer/install/team_solution/lib/team_solution
+[1.118s] 
+[1.118s] Installed /home/kartik/cartographer_ws/cartographer/build/team_solution
+[1.118s] running symlink_data
+[1.137s] Invoked command in '/home/kartik/cartographer_ws/cartographer/build/team_solution' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kartik/cartographer_ws/cartographer/build/team_solution/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kartik/cartographer_ws/cartographer/install/team_solution/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kartik/cartographer_ws/cartographer/build/team_solution/build --no-deps symlink_data
